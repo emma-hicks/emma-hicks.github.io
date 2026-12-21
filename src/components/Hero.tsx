@@ -1,32 +1,16 @@
-import {ResilientImage} from './ResilientImage';
-
 export function Hero() {
   return (
-    <section id="about" className="pt-8 pb-12 sm:pt-12 sm:pb-16">
+    <section id="about" className="pt-10 pb-12 sm:pt-14 sm:pb-16">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="sr-only">Emma Hicks — Data &amp; Systems Administrator</h1>
 
-        {/* 2-Column Split-Screen Hero */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          <div className="lg:col-span-5">
-            <p className="text-base sm:text-[17px] leading-[1.75] text-[#0F172A] font-medium">
-              Data &amp; Systems Administrator with 20 years’ experience delivering accurate data management across the
-              charity, education and engineering sectors. Proven track record in optimising MIS, CRM, Financial
-              Management Systems (FMS), and Excel, backed by recent professional development in SQL, Python, and AI.
-            </p>
-          </div>
-
-          {/* Right Column: Slightly Larger Uploaded Banner */}
-          <div className="lg:col-span-7 flex justify-center lg:justify-end">
-            <div className="w-full max-w-[660px] rounded-xl overflow-hidden border border-[#E2E8F0] bg-white shadow-xs">
-              <ResilientImage
-                src="/assets/aistudio/Data_and_Systems_Innovation_Banner_151ca9f7.png"
-                alt="Data & Systems Administrator — Experience, Insight, Solutions across Charity, Education, Engineering, Data Management, MIS & CRM Systems, Financial Management Systems (FMS), Excel, SQL, Python, and AI"
-                fallbackTitle="Emma Hicks · Data & Systems Administrator"
-                className="w-full h-auto block object-contain"
-              />
-            </div>
-          </div>
+        {/* Clean, text-led executive summary */}
+        <div className="max-w-3xl">
+          <p className="text-xl sm:text-2xl leading-[1.6] text-[#0F172A] font-medium tracking-tight text-balance">
+            Data &amp; Systems Administrator with 20 years’ experience delivering accurate data management across the
+            charity, education and engineering sectors. Proven track record in optimising MIS, CRM, Financial
+            Management Systems (FMS), and Excel, backed by recent professional development in SQL, Python, and AI.
+          </p>
         </div>
 
         {/* Full-Width 4-Column Credential Summary Row */}

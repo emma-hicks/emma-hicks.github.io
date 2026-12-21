@@ -37,8 +37,9 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800 flex justify-end text-xs text-slate-500 dark:text-slate-400">
-          <p className="text-right">&copy; {new Date().getFullYear()} Emma Hicks. All rights reserved.</p>
+        <div className="mt-8 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <p>Created with Google AI Studio.</p>
+          <p className="sm:text-right">&copy; {new Date().getFullYear()} Emma Hicks. All rights reserved.</p>
         </div>
       </div>
     </footer>

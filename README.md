@@ -6,6 +6,8 @@ Personal portfolio website for **Emma Hicks**, a UK-based Data & Systems Adminis
 
 A modern, responsive, single-page portfolio built with React, TypeScript, Vite, and Tailwind CSS.
 
+> **Note:** This website was created with Google AI Studio.
+
 ### Sections
 
 - **About & Profile:** Executive summary, LinkedIn call-to-action, professional profile links (GitHub, Kaggle, Tableau Public, Credly, myGwork), and an overview of core metrics and memberships.
@@ -14,6 +16,7 @@ A modern, responsive, single-page portfolio built with React, TypeScript, Vite, 
   - [Python Path Assessment](https://python-path-assessment.vercel.app) — Interactive Python training and certification studio running via Pyodide WebAssembly.
   - [Trans Signpost UK](https://trans-signpost-uk.vercel.app) — Independent, privacy-first static resource hub grounded in UK legislation, NHS commissioning pathways, and GOV.UK procedures.
   - [Trans Thrive](https://trans-thrive.vercel.app) — Uplifting, privacy-first monthly digital magazine for transgender and non-binary people.
+  - Saltwater Echo ([SoundCloud](https://www.soundcloud.com/saltwater-echo/) · [YouTube](https://www.youtube.com/@SaltwaterEcho)) — Independent, non-commercial AI-generated Balearic trance and progressive house music project created with Google Flow Music.
 - **Technical Skills & Professional Memberships:**
   - Core systems expertise in MIS, CRM, Financial Management Systems (FMS), Excel, and Data Governance & Accuracy.
   - Professional memberships with **BCS – The Chartered Institute for IT (MBCS)** and **DAMA UK – The Data Management Association**.

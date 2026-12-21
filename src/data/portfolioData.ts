@@ -5,6 +5,11 @@ export interface SocialProfile {
   key: 'linkedin' | 'github' | 'kaggle' | 'tableau' | 'credly' | 'mygwork';
 }
 
+export interface ProjectLink {
+  label: string;
+  url: string;
+}
+
 export interface ProjectItem {
   id: string;
   index: string;
@@ -12,6 +17,7 @@ export interface ProjectItem {
   url: string;
   tags: string[];
   description: string;
+  links?: ProjectLink[];
 }
 
 export interface VerifiedSkill {
@@ -115,6 +121,19 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     tags: ['Google AI Studio', 'GitHub', 'Vercel'],
     description:
       'Built with Google AI Studio, version-controlled via GitHub, and deployed on Vercel: An uplifting, privacy-first monthly digital magazine curating positive news, community milestones, art, media representation, and everyday joy for transgender and non-binary people.',
+  },
+  {
+    id: 'saltwater-echo',
+    index: '05',
+    title: 'Saltwater Echo',
+    url: 'https://www.soundcloud.com/saltwater-echo/',
+    tags: ['Google Flow Music', 'Generative AI', 'SoundCloud', 'YouTube'],
+    description:
+      'Created with Google Flow Music and published to SoundCloud and YouTube: an independent, non-commercial creative project exploring AI-generated music. Featuring sun-drenched Balearic trance and progressive house at 130 BPM—blending analogue strings, shimmering plucks, and coastal melodies—with all concept, curation, and creative direction led by Saltwater Echo.',
+    links: [
+      {label: 'Listen on SoundCloud', url: 'https://www.soundcloud.com/saltwater-echo/'},
+      {label: 'Watch on YouTube', url: 'https://www.youtube.com/@SaltwaterEcho'},
+    ],
   },
 ];
 
