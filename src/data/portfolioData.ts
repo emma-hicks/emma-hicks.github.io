@@ -137,26 +137,41 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
 ];
 
-export const CORE_SYSTEMS_EXPERTISE: {title: string; detail: string}[] = [
+export const KEY_SKILLS: {title: string; detail: string}[] = [
   {
-    title: 'Management Information Systems (MIS)',
-    detail: 'System administration, schema integrity, reporting workflows, and user access governance.',
+    title: 'Data Management & Analytics',
+    detail:
+      'Utilised MS Excel alongside Airtable to cleanse, validate, transform, and visualise data, delivering clear reporting to support strategic decision-making.',
   },
   {
-    title: 'Customer Relationship Management (CRM)',
-    detail: 'Database optimisation, segmentation accuracy, stakeholder reporting, and lifecycle tracking.',
+    title: 'Business Systems & CRMs',
+    detail:
+      'Managed end-to-end administration of user profiles, relationship data, and recruitment records within CiviCRM and database systems.',
   },
   {
-    title: 'Financial Management Systems (FMS)',
-    detail: 'Audit-ready financial records, ledger reconciliation support, and cross-system alignment.',
+    title: 'Technical Development',
+    detail:
+      'Applied SQL and Python fundamentals practically to execute data analysis, data visualisation, and core programming workflows.',
   },
   {
-    title: 'Excel',
-    detail: 'Complex analytical models, automated data cleansing, lookups, and executive reporting.',
+    title: 'Applied AI & Prompt Engineering',
+    detail:
+      'Developed functional, prompt-driven applications using Google AI Studio and AWS PartyRock to explore and support business workflows.',
   },
   {
-    title: 'Data Governance & Accuracy',
-    detail: '20 years upholding strict data quality, compliance, and reliability across regulated sectors.',
+    title: 'Retail IT Operations',
+    detail:
+      'Operated Cybertill EPOS and Gift Aid retail software to accurately process financial activity, banking, volunteer hours, and product labelling.',
+  },
+  {
+    title: 'Technical Support & Training',
+    detail:
+      'Guided and supported team members with technical and operational queries, ensuring accurate and efficient use of IT systems and retail software.',
+  },
+  {
+    title: 'Stakeholder Engagement',
+    detail:
+      'Conducted virtual campaign briefings and online advocacy meetings with high-profile stakeholders, including Members of Parliament.',
   },
 ];
 

@@ -31,7 +31,7 @@ export function ProjectsSection() {
                 <div>
                   <div className="flex items-baseline justify-between gap-4 mb-3">
                     <h3 className="text-xl font-bold tracking-tight text-[#0F172A] dark:text-white group-hover:text-[#2563EB] dark:group-hover:text-[#60A5FA] transition-colors">
-                      {project.index}. {project.title}
+                      {project.title}
                     </h3>
                   </div>
 

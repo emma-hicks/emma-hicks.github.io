@@ -1,6 +1,6 @@
 import {ArrowUpRight, BadgeCheck, ExternalLink} from 'lucide-react';
 import {
-  CORE_SYSTEMS_EXPERTISE,
+  KEY_SKILLS,
   MEMBERSHIPS,
   VERIFIED_SKILLS,
 } from '../data/portfolioData';
@@ -14,7 +14,7 @@ export function SkillsAndMemberships() {
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-10 sm:mb-12">
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#0F172A] dark:text-white text-balance">
-            Technical Skills &amp; Professional Memberships
+            Key Skills &amp; Professional Memberships
           </h2>
           <p className="mt-3 text-base text-slate-600 dark:text-slate-300 leading-relaxed">
             Enterprise systems administration paired with verified programming credentials and chartered professional standing.
@@ -22,13 +22,13 @@ export function SkillsAndMemberships() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
-          {/* Core Systems & Data Expertise */}
+          {/* Key Skills */}
           <div className="lg:col-span-7 bg-white dark:bg-slate-900 border border-[#E2E8F0] dark:border-slate-800 rounded-xl p-6 sm:p-8">
             <h3 className="text-lg font-bold text-[#0F172A] dark:text-white tracking-tight mb-6">
-              Core Systems &amp; Data Expertise
+              Key Skills
             </h3>
             <dl className="divide-y divide-slate-100 dark:divide-slate-800">
-              {CORE_SYSTEMS_EXPERTISE.map((item) => (
+              {KEY_SKILLS.map((item) => (
                 <div key={item.title} className="py-4 first:pt-0 last:pb-0">
                   <dt className="text-sm sm:text-[15px] font-semibold text-[#0F172A] dark:text-slate-100">
                     {item.title}

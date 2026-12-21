@@ -17,8 +17,8 @@ A modern, responsive, single-page portfolio built with React, TypeScript, Vite, 
   - [Trans Signpost UK](https://trans-signpost-uk.vercel.app) — Independent, privacy-first static resource hub grounded in UK legislation, NHS commissioning pathways, and GOV.UK procedures.
   - [Trans Thrive](https://trans-thrive.vercel.app) — Uplifting, privacy-first monthly digital magazine for transgender and non-binary people.
   - Saltwater Echo ([SoundCloud](https://www.soundcloud.com/saltwater-echo/) · [YouTube](https://www.youtube.com/@SaltwaterEcho)) — Independent, non-commercial AI-generated Balearic trance and progressive house music project created with Google Flow Music.
-- **Technical Skills & Professional Memberships:**
-  - Core systems expertise in MIS, CRM, Financial Management Systems (FMS), Excel, and Data Governance & Accuracy.
+- **Key Skills & Professional Memberships:**
+  - Data management & analytics (Excel, Airtable), business systems & CRMs (CiviCRM), technical development (SQL, Python), applied AI & prompt engineering (Google AI Studio, AWS PartyRock), retail IT operations (Cybertill EPOS, Gift Aid), technical support & training, and stakeholder engagement.
   - Professional memberships with **BCS – The Chartered Institute for IT (MBCS)** and **DAMA UK – The Data Management Association**.
   - Clickable verified programming skill credentials (SQL, MySQL, PostgreSQL, Python, Pandas).
 - **Certifications & Digital Badges:** Coursera Professional Certificates (Google Cloud, Google AI, AWS), ACCA specialist certificates, and interactive digital badge previews.
