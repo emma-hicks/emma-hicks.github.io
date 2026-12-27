@@ -199,25 +199,25 @@ export const MEMBERSHIPS: MembershipItem[] = [
 export const DIGITAL_BADGES: BadgeItem[] = [
   {
     id: 'badge-1',
-    imageUrl: '/assets/aistudio/pin-professional_1c27103a.jpg',
+    imageUrl: 'assets/aistudio/pin-professional_1c27103a.jpg',
     title: 'BCS Professional Member (MBCS)',
     issuer: 'BCS – The Chartered Institute for IT',
   },
   {
     id: 'badge-2',
-    imageUrl: '/assets/aistudio/google-ai-professional-certificate_edd03ed9.png',
+    imageUrl: 'assets/aistudio/google-ai-professional-certificate_edd03ed9.png',
     title: 'Google AI Professional Certificate',
     issuer: 'Google · Coursera',
   },
   {
     id: 'badge-3',
-    imageUrl: '/assets/aistudio/7396_Ethical_Artificial_Intelligence__AI__badge_1680297_ef859fac.png',
+    imageUrl: 'assets/aistudio/7396_Ethical_Artificial_Intelligence__AI__badge_1680297_ef859fac.png',
     title: 'Certificate in Ethical Artificial Intelligence (AI)',
     issuer: 'ACCA & CISI',
   },
   {
     id: 'badge-4',
-    imageUrl: '/assets/aistudio/Sustainability_Frameworks_Ethics_Certificate_badgeA_1920316_b3b7be68.png',
+    imageUrl: 'assets/aistudio/Sustainability_Frameworks_Ethics_Certificate_badgeA_1920316_b3b7be68.png',
     title: 'Certificate in Sustainability Frameworks and Ethics',
     issuer: 'ACCA',
   },
@@ -269,7 +269,7 @@ export const EDUCATION_ITEMS: EducationItem[] = [
 ];
 
 export const PROSTATE_CANCER_UK = {
-  logoUrl: '/assets/aistudio/pcuk_supporting_black_rgb_supporting-1_ae65ebd0.png',
+  logoUrl: 'assets/aistudio/pcuk_supporting_black_rgb_supporting-1_ae65ebd0.png',
   url: 'https://prostatecanceruk.org',
   charityNumbers:
     'Prostate Cancer UK is a registered charity in England and Wales (1005541) and in Scotland (SC039332). Registered company 02653887.',
