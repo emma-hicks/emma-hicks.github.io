@@ -6,10 +6,22 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/emma-hicks/', //
+    base: '/emma-hicks/',
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'fix-asset-paths-for-gh-pages',
+        apply: 'build',
+        transform(code, id) {
+          if (id.endsWith('.tsx') || id.endsWith('.ts') || id.endsWith('.jsx') || id.endsWith('.js')) {
+            return code.replace(/["'`]\/src\/assets\//g, (match) => {
+              const quote = match[0];
+              return `${quote}/emma-hicks/src/assets/`;
+            });
+          }
+        },
+      },
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
