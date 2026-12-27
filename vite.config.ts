@@ -11,13 +11,13 @@ export default defineConfig(() => {
       react(),
       tailwindcss(),
       {
-        name: 'fix-asset-paths-for-gh-pages',
+        name: 'fix-gh-pages-paths',
         apply: 'build',
         transform(code, id) {
           if (id.endsWith('.tsx') || id.endsWith('.ts') || id.endsWith('.jsx') || id.endsWith('.js')) {
-            return code.replace(/["'`]\/src\/assets\//g, (match) => {
+            return code.replace(/["'`]\/(src\/assets|assets)\//g, (match, folder) => {
               const quote = match[0];
-              return `${quote}/emma-hicks/src/assets/`;
+              return `${quote}/emma-hicks/${folder}/`;
             });
           }
         },
