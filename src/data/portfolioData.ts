@@ -55,7 +55,7 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/emmahicks01';
 export const SOCIAL_PROFILES: SocialProfile[] = [
   {
     name: 'GitHub',
-    url: 'https://github.com/emma-on-github',
+    url: 'https://github.com/emma-hicks',
     label: 'GitHub profile',
     key: 'github',
   },
