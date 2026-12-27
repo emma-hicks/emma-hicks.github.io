@@ -95,7 +95,7 @@ npm run preview
 - **GitHub:** [github.com/emma-on-github](https://github.com/emma-on-github)
 - **Kaggle:** [kaggle.com/emmahicks](https://www.kaggle.com/emmahicks)
 - **Tableau Public:** [public.tableau.com/app/profile/emmahicks/vizzes](https://public.tableau.com/app/profile/emmahicks/vizzes)
-- **Credly:** [credly.com/users/emma-louise-hicks](https://www.credly.com/users/emma-louise-hicks)
+- **Credly:** [credly.com/users/emma-hicks01](https://www.credly.com/users/emma-hicks01)
 - **myGwork:** [Emma Hicks on myGwork](https://www.mygwork.com/en/members/professionals/emma-hicks/detail)
 
 ## License

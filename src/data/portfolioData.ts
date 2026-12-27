@@ -73,7 +73,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
   },
   {
     name: 'Credly',
-    url: 'https://www.credly.com/users/emma-louise-hicks',
+    url: 'https://www.credly.com/users/emma-hicks01',
     label: 'Credly digital credentials',
     key: 'credly',
   },
