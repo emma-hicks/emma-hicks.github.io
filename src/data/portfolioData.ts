@@ -54,6 +54,12 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/emmahicks01';
 
 export const SOCIAL_PROFILES: SocialProfile[] = [
   {
+    name: 'myGwork',
+    url: 'https://www.mygwork.com/en/members/professionals/emma-hicks/detail',
+    label: 'myGwork professional profile',
+    key: 'mygwork',
+  },
+  {
     name: 'GitHub',
     url: 'https://github.com/emma-hicks',
     label: 'GitHub profile',
@@ -66,22 +72,16 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
     key: 'kaggle',
   },
   {
-    name: 'Tableau Public',
-    url: 'https://public.tableau.com/app/profile/emmahicks/vizzes',
-    label: 'Tableau Public visualisations',
-    key: 'tableau',
-  },
-  {
     name: 'Credly',
     url: 'https://www.credly.com/users/emma-hicks01',
     label: 'Credly digital credentials',
     key: 'credly',
   },
   {
-    name: 'myGwork',
-    url: 'https://www.mygwork.com/en/members/professionals/emma-hicks/detail',
-    label: 'myGwork professional profile',
-    key: 'mygwork',
+    name: 'Tableau Public',
+    url: 'https://public.tableau.com/app/profile/emmahicks/vizzes',
+    label: 'Tableau Public visualisations',
+    key: 'tableau',
   },
 ];
 
